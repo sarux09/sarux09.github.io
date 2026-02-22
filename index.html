@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Italia e l'Impero Romano</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background: rgba(0, 0, 0, 0.8);
+            color: #fff;
+            text-align: center;
+            padding: 40px 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        header p {
+            font-size: 1.2em;
+            color: #ddd;
+        }
+
+        .content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        .card h2 {
+            color: #764ba2;
+            margin-bottom: 15px;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+
+        .card p {
+            margin-bottom: 10px;
+            text-align: justify;
+        }
+
+        .card ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+        .card li {
+            margin-bottom: 8px;
+        }
+
+        .timeline {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+        }
+
+        .timeline h2 {
+            color: #764ba2;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .timeline-item {
+            padding: 15px;
+            margin: 15px 0;
+            border-left: 4px solid #667eea;
+            background: #f8f9fa;
+            border-radius: 5px;
+        }
+
+        .timeline-item strong {
+            color: #764ba2;
+        }
+
+        footer {
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 768px) {
+            .content {
+                grid-template-columns: 1fr;
+            }
+
+            header h1 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🏛️ Italia e l'Impero Romano</h1>
+            <p>Un viaggio attraverso la storia di una civiltà straordinaria</p>
+        </header>
+
+        <div class="content">
+            <div class="card">
+                <h2>L'Italia nell'Antichità</h2>
+                <p>L'Italia, nota nella antichità come <strong>Penisola Italica</strong>, è stata la culla di una delle più grandi civiltà del mondo antico. Prima dell'ascesa di Roma, la penisola era abitata da vari popoli come gli Etruschi, i Latini, i Sabini e i Volsci.</p>
+                <p>La fondazione di Roma nel 753 a.C. (secondo la tradizione) segnò l'inizio di una storia che avrebbe trasformato l'intera Europa, l'Asia occidentale e l'Africa settentrionale.</p>
+            </div>
+
+            <div class="card">
+                <h2>L'Impero Romano</h2>
+                <p>L'Impero Romano fu uno degli stati più vasti e potenti della storia, raggiungendo la sua massima estensione nel 117 d.C. sotto Traiano. L'impero copriva circa 5 milioni di km² e aveva una popolazione di circa 70 milioni di persone.</p>
+                <p>Roma introdusse:</p>
+                <ul>
+                    <li>Un sistema legale avanzato</li>
+                    <li>Infrastrutture tecnologiche (acquedotti, strade)</li>
+                    <li>Una lingua comune (il latino)</li>
+                    <li>Amministrazione centrale ed efficiente</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2>Politica e Governo</h2>
+                <p>La struttura politica romana evolse nel tempo:</p>
+                <ul>
+                    <li><strong>Regno (753-509 a.C.):</strong> Governato da re con il Senato</li>
+                    <li><strong>Repubblica (509-27 a.C.):</strong> Sistema consolare con elezioni annuali</li>
+                    <li><strong>Impero (27 a.C.-476 d.C.):</strong> Augusto fondò il principato</li>
+                </ul>
+                <p>Il Senato Romano rimase un'istituzione importante anche durante l'Impero, anche se il potere reale risiedeva negli Imperatori.</p>
+            </div>
+
+            <div class="card">
+                <h2>Cultura e Società</h2>
+                <p>I Romani crearono una ricca cultura con importanti contributi in:</p>
+                <ul>
+                    <li><strong>Letteratura:</strong> Virgilio, Orazio, Ovidio</li>
+                    <li><strong>Filosofia:</strong> Stoicismo e platonismo</li>
+                    <li><strong>Architettura:</strong> Colosseo, Pantheon, Fori</li>
+                    <li><strong>Diritto:</strong> Base del sistema legale occidentale</li>
+                </ul>
+                <p>La società romana era gerarchica, con cittadini, non-cittadini e schiavi.</p>
+            </div>
+        </div>
+
+        <div class="timeline">
+            <h2>Timeline dell'Impero Romano</h2>
+            
+            <div class="timeline-item">
+                <strong>753 a.C.:</strong> Leggendaria fondazione di Roma
+            </div>
+
+            <div class="timeline-item">
+                <strong>509 a.C.:</strong> Fine della monarchia; inizio della Repubblica Romana
+            </div>
+
+            <div class="timeline-item">
+                <strong>146 a.C.:</strong> Roma domina il Mediterraneo dopo le guerre puniche
+            </div>
+
+            <div class="timeline-item">
+                <strong>27 a.C.:</strong> Augusto proclamato primo imperatore; inizio dell'Impero Romano
+            </div>
+
+            <div class="timeline-item">
+                <strong>79 d.C.:</strong> Eruzione del Vesuvio; distruzione di Pompei ed Ercolano
+            </div>
+
+            <div class="timeline-item">
+                <strong>117 d.C.:</strong> L'Impero raggiunge la massima estensione sotto Traiano
+            </div>
+
+            <div class="timeline-item">
+                <strong>312 d.C.:</strong> Costantino converte il cristianesimo; Ponte Milvio
+            </div>
+
+            <div class="timeline-item">
+                <strong>395 d.C.:</strong> Divisione dell'Impero Romano in Occidente e Oriente
+            </div>
+
+            <div class="timeline-item">
+                <strong>476 d.C.:</strong> Caduta dell'Impero Romano d'Occidente; fine dell'era antica
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 L'Italia e l'Impero Romano | Una riflessione sulla storia umana</p>
+            <p>Creato per educare e ispirare la curiosità storica</p>
+        </footer>
+    </div>
+</body>
+</html>
